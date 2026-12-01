@@ -1,0 +1,17 @@
+Boulder Spanish Practice Trail — demonstration audio
+
+All spoken text is original learning material prepared for this concept.
+Audio examples use the synthetic es_MX-ald-medium voice through Piper.
+They are not recordings of Boulder Spanish staff and do not imply school endorsement.
+
+Voice model: https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_MX/ald/medium
+Model card retrieved 27 November 2026:
+Language: Spanish, Mexico. One speaker. Medium quality. 22,050 Hz.
+Dataset: https://huggingface.co/datasets/rmcpantoja/Ald_Mexican_Spanish_speech_dataset
+Dataset license declared by the model card: Unlicense (http://unlicense.org).
+The current model is fine-tuned from the rdh base model, declared CC0.
+
+Piper authoring tool: https://github.com/OHF-Voice/piper1-gpl
+Piper software/model weights are not shipped in this website.
+Sample MP3 files are included locally; playing them does not contact a speech API.
+Optional Spanish system voices use the viewer's device/browser speech service.
