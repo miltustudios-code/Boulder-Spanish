@@ -15,3 +15,27 @@ Piper authoring tool: https://github.com/OHF-Voice/piper1-gpl
 Piper software/model weights are not shipped in this website.
 Sample MP3 files are included locally; playing them does not contact a speech API.
 Optional Spanish system voices use the viewer's device/browser speech service.
+
+Distinct dialogue voices — added 1 December 2026
+
+Lucía, Nora, Ana and Elena: synthetic es_AR-daniela-high (female), Spanish, Argentina.
+Marta: synthetic es_ES-sharvard-medium speaker F (id 1), Spanish, Spain.
+Ben, Pablo and Tomás retain the included es_MX-ald-medium recordings.
+These are generic synthetic character voices, not school staff or voice imitations.
+Speaker-specific clips were newly synthesised from the original dialogue text, then converted to MP3 and loudness-normalised.
+
+Daniela model and original model card:
+https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_AR/daniela/high
+Trained by https://huggingface.co/larcanio/piper-voices
+Dataset: https://www.openslr.org/61/
+Dataset license declared by the model card: Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/
+The dialogue-daniela-*.mp3 adaptations are distributed under CC BY-SA 4.0 with attribution to those voice/dataset contributors.
+
+Sharvard model and original model card:
+https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/sharvard/medium
+Model published by Michael Hansen / rhasspy; dataset: https://datashare.ed.ac.uk/handle/10283/574
+Dataset license declared by the model card: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+The dialogue-sharvard-female-*.mp3 adaptations are distributed under CC BY 3.0 with attribution to those model/dataset contributors.
+
+Authoring uses Piper. Models and authoring dependencies are not shipped with the website.
+Playback remains local to the site, including normal speed, slow mode and single-turn replay.

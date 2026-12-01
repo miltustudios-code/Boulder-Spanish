@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "speakers": {
+    "Lucía": {
+      "voice": "daniela",
+      "gender": "female"
+    },
+    "Nora": {
+      "voice": "daniela",
+      "gender": "female"
+    },
+    "Ana": {
+      "voice": "daniela",
+      "gender": "female"
+    },
+    "Elena": {
+      "voice": "daniela",
+      "gender": "female"
+    },
+    "Marta": {
+      "voice": "sharvard-female",
+      "gender": "female"
+    }
+  },
+  "clips": {
+    "Lucía": {
+      "Hola, soy Lucía. ¿Cómo te llamas?": "dialogue-daniela-5adb1020e6517a297943.mp3",
+      "Igualmente. ¿De dónde eres, Ben?": "dialogue-daniela-89007cccd1b04d2d8f32.mp3",
+      "Soy de Chicago y vivo en Longmont.": "dialogue-daniela-7ba0429831fbaaf1417b.mp3",
+      "Sí, estudio español aquí. ¿Y tú?": "dialogue-daniela-916d5d87946fc8adf674.mp3",
+      "Hasta luego, Ben.": "dialogue-daniela-e7ac8bfade4b454b2a10.mp3",
+      "Sí, trabajo en una biblioteca. ¿Y tú?": "dialogue-daniela-3ad6a529d2911b5c3eeb.mp3",
+      "Hablo inglés y un poco de español.": "dialogue-daniela-964c9db652848618b1ba.mp3",
+      "Estudio español para hablar con mi familia. ¿Y tú?": "dialogue-daniela-4d038c2b29c776812375.mp3",
+      "¿Estudias español aquí?": "dialogue-daniela-be19e9f6f97c53376bcb.mp3",
+      "¡Muy bien! Hasta luego.": "dialogue-daniela-f6bfc21953568ccabd28.mp3"
+    },
+    "Nora": {
+      "Hola, soy Nora. Soy profesora.": "dialogue-daniela-d7d1a146cc95754e640d.mp3",
+      "Hoy estoy cansada. ¿Y tú?": "dialogue-daniela-13e81a11328e5d348220.mp3",
+      "¿Dónde estás ahora?": "dialogue-daniela-b5a4f644240d0a800a58.mp3",
+      "Yo estoy en mi casa.": "dialogue-daniela-3faddbd1ac8794c51131.mp3",
+      "Normalmente soy tranquila, pero hoy estoy nerviosa.": "dialogue-daniela-2b57b9358ba1e7750083.mp3",
+      "Porque tengo una presentación.": "dialogue-daniela-b2732fdb3eee45a72ec5.mp3"
+    },
+    "Ana": {
+      "Marta y yo somos profesoras.": "dialogue-daniela-786af6801b55b9581f9f.mp3",
+      "Nuestros compañeros son estudiantes.": "dialogue-daniela-cc0ba4258185de68a19c.mp3"
+    },
+    "Elena": {
+      "Estamos en Mérida. ¿Qué quieres hacer esta tarde?": "dialogue-daniela-9f3a7e3702d8ed444c6f.mp3",
+      "Buena idea. ¿Dónde está?": "dialogue-daniela-2f6789c2aebd06f59f01.mp3",
+      "Perfecto. Después podemos tomar un café.": "dialogue-daniela-60b96ac1217c76f24746.mp3",
+      "¿Vamos al museo a las cuatro?": "dialogue-daniela-ae1d285e304a12eeb03d.mp3",
+      "¿Podemos ir a las cinco y media?": "dialogue-daniela-0576e569b39b3aaf82ea.mp3",
+      "Mejor en la entrada del museo.": "dialogue-daniela-cdbf076ad22898bca150.mp3",
+      "Hoy el museo está cerrado.": "dialogue-daniela-a3456421b51089e9a246.mp3",
+      "Prefiero ir a un café porque llueve.": "dialogue-daniela-3fa561a601a0ac94af53.mp3",
+      "Perdón, ¿a las seis o a las siete?": "dialogue-daniela-8bc7984fee1326d91356.mp3"
+    },
+    "Marta": {
+      "Hoy estamos cansadas. Estamos en la biblioteca.": "dialogue-sharvard-female-8d64a7b34a507da88c4d.mp3",
+      "Hoy están contentos. Están en la escuela.": "dialogue-sharvard-female-5a962c6be85679fff728.mp3"
+    }
+  }
+}
